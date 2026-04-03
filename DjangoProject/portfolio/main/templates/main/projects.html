@@ -1,0 +1,55 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block content %}
+<section id="projects" class="hero">
+<div class="section">
+    <p class="small-heading fade-up">WHAT I'VE BUILT</p>
+    <h2 class="big-title fade-up delay-1">My Projects</h2>
+    <p class="contact-sub fade-up delay-2">
+        A showcase of my works
+    </p>
+
+    <div class="projects-container">
+
+        <div class="project-card fade-up delay-2">
+            <img src="{% static 'images/NewspaperHy.png' %}"onclick="openModal(this.src)"
+                 class="project-img">
+
+            <h3>Newspaper Page</h3>
+            <p>A professional layout demonstrating clear information hierarchy and traditional grid design.</p>
+
+            <div class="tools">
+                <span class="tool">Photoshop</span>
+            </div>
+        </div>
+
+        <div class="project-card fade-up delay-3">
+            <img src="{% static 'images/HYACOVER.png' %}"onclick="openModal(this.src)"
+                 class="project-img">
+
+            <h3>Cyberpunk Cover</h3>
+            <p>A futuristic magazine layout featuring bold red-on-black digital art and tech-inspired typography.</p>
+
+            <div class="tools">
+                <span class="tool">Photoshop</span>
+                <span class="tool">Adobe Illustration</span>
+            </div>
+        </div>
+
+        <div class="project-card fade-up delay-4">
+            <img src="{% static 'images/PosterHy2.jpg' %}"onclick="openModal(this.src)"
+                 class="project-img">
+
+            <h3>Sports Poster</h3>
+            <p>A high-energy event flyer using dynamic photo-masking and vibrant colors for university intramurals.</p>
+
+            <div class="tools">
+                <span class="tool">Photoshop</span>
+            </div>
+        </div>
+
+    </div>
+</div>
+</section>
+{% endblock %}

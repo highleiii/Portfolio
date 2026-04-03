@@ -1,0 +1,56 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block content %}
+<section id="about" class="hero">
+<div class="section about-container">
+
+    <div class="about-top">
+
+        <div class="about-image">
+            <div class="flower-ring">
+                <img src="{% static 'images/me.jpg' %}" alt="My Photo">
+            </div>
+        </div>
+
+        <div class="about-text">
+            <p class="small-heading fade-up">GET TO KNOW ME</p>
+            <h2 class="big-title fade-up delay-1">About Me</h2>
+            <h4 class="fade-up delay-2">
+                A 3rd Year BSIT Student at Negros Oriental State University Bayawan-Santa Catalina Campus
+            </h4>
+
+            <p class="fade-up delay-3">
+                📍 HDA. San Ramon, Poblacion, Bayawan City
+            </p>
+
+            <p class="fade-up delay-4">
+                📞 +63 975 177 0169
+            </p>
+        </div>
+
+    </div>
+
+    <div class="about-bottom">
+
+        <div class="info-box fade-up delay-5">
+            <h3>Career Goals</h3>
+            <p>
+                Become a full-stack developer and UI designer.
+                Build aesthetic and functional web applications.
+            </p>
+        </div>
+
+        <div class="info-box fade-up delay-4">
+            <h3>Interests</h3>
+            <p>
+                Web design, graphic design, animation,
+                UI/UX, and learning new technologies.
+            </p>
+        </div>
+
+    </div>
+
+</div>
+</section>
+{% endblock %}
